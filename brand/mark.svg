@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="CA">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#0b172a"/>
+  <rect x="18" y="18" width="476" height="476" rx="110" fill="none" stroke="#54dfc2" stroke-width="8"/>
+  <text x="256" y="335" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="196" font-weight="800" letter-spacing="-18" fill="#54dfc2">CA</text>
+</svg>
